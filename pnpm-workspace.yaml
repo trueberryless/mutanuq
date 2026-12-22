@@ -7,3 +7,7 @@ minimumReleaseAgeExclude:
   - starlight-group-pages
   - starlight-sidebar-topics-dropdown
   - starlight-view-modes
+
+overrides:
+  # speech-rule-engine 4 pins a vulnerable version
+  "speech-rule-engine@4>@xmldom/xmldom": ^0.9.12
