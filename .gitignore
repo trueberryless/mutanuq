@@ -136,3 +136,10 @@ dist
 
 # macOS-specific files
 .DS_Store
+
+# Netlify
+.netlify
+
+# Playwright
+playwright-report/
+test-results/
