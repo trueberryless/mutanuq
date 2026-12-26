@@ -1,6 +1,10 @@
 allowBuilds:
   esbuild: false
   sharp: true
+  "@parcel/watcher": false
+  "@tailwindcss/oxide": false
+  canvas: false
+  unrs-resolver: false
 
 minimumReleaseAgeExclude:
   - astro-contributors
@@ -11,3 +15,9 @@ minimumReleaseAgeExclude:
 overrides:
   # speech-rule-engine 4 pins a vulnerable version
   "speech-rule-engine@4>@xmldom/xmldom": ^0.9.12
+
+trustPolicy: no-downgrade
+trustPolicyIgnoreAfter: 43200
+# Releases have no provenance after 1.5.2, so `no-downgrade` flags every recent version.
+trustPolicyExclude:
+  - "@netlify/serverless-functions-api"
