@@ -185,4 +185,4 @@ Auch der Staat kann versagen (**Staatsversagen**), etwa durch fehlende Informati
 
 - [Bundeswettbewerbsbehörde](https://www.bwb.gv.at/)
 - N. Gregory Mankiw, Mark P. Taylor: _Grundzüge der Volkswirtschaftslehre_, Schäffer-Poeschel
-- [Oesterreichische Nationalbank: Wirtschaftsbildung](https://www.oenb.at/ueber-uns/Wirtschaftsbildung.html)
+- [Oesterreichische Nationalbank: Finanzbildung](https://finanzbildung.oenb.at/)
