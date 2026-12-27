@@ -162,6 +162,6 @@ In der Realität gibt es nur Mischformen. Österreich und Deutschland haben eine
 
 ## Weiterführende Quellen
 
-- [Oesterreichische Nationalbank: Wirtschaftsbildung](https://www.oenb.at/ueber-uns/Wirtschaftsbildung.html)
+- [Oesterreichische Nationalbank: Finanzbildung](https://finanzbildung.oenb.at/)
 - N. Gregory Mankiw, Mark P. Taylor: _Grundzüge der Volkswirtschaftslehre_, Schäffer-Poeschel
 - [Wirtschaftskammer Österreich: Wirtschaftslexikon und Statistik](https://www.wko.at/statistik/)

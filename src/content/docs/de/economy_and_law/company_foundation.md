@@ -48,7 +48,7 @@ Ohne eine eigene Geschäftsidee kann sich das Unternehmen nicht von der Konkurre
 
 Unternehmensübernahme bedeutet, dass man ein bereits bestehendes Unternehmen übernimmt und nun quasi den Geschäftsführer ablöst und selbst selbstständig wird.
 
-> [Nachfolgebörse](https://firmen.wko.at/suche_nachfolgeboerse/), [Franchisebörse](https://www.wko.at/gruendung/franchiseboerse?shorturl=franchiseb%F6rseat), [Komma-net](https://www.wirtschaftswissen.de/unternehmensfuehrung/marketing/unternehmenskommunikation/)
+> [Nachfolgebörse](https://firmen.wko.at/suche_nachfolgeboerse/), [Franchising](https://www.wko.at/gruendung/franchising), [Komma-net](https://www.wirtschaftswissen.de/unternehmensfuehrung/marketing/unternehmenskommunikation/)
 
 ##### Vorteile
 

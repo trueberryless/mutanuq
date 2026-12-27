@@ -48,7 +48,7 @@ Without its own business idea, a company cannot stand out from the competition. 
 
 A company takeover means taking over an already existing company, basically replacing the managing director and becoming self-employed.
 
-> [Succession exchange](https://firmen.wko.at/suche_nachfolgeboerse/), [franchise exchange](https://www.wko.at/gruendung/franchiseboerse?shorturl=franchiseb%F6rseat), [Komma-net](https://www.wirtschaftswissen.de/unternehmensfuehrung/marketing/unternehmenskommunikation/)
+> [Succession exchange](https://firmen.wko.at/suche_nachfolgeboerse/), [franchising](https://www.wko.at/gruendung/franchising), [Komma-net](https://www.wirtschaftswissen.de/unternehmensfuehrung/marketing/unternehmenskommunikation/)
 
 ##### Advantages
 
