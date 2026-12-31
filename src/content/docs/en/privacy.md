@@ -1,5 +1,6 @@
 ---
 title: Privacy & Terms
+description: How Mutanuq handles data, contributions and external links, plus the terms of use, copyright and liability.
 template: splash
 ---
 

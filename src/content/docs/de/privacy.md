@@ -1,5 +1,6 @@
 ---
 title: Datenschutz & Nutzungsbedingungen
+description: Wie Mutanuq mit Daten, Beiträgen und externen Links umgeht, sowie Nutzungsbedingungen, Urheberrecht und Haftung.
 template: splash
 ---
 
